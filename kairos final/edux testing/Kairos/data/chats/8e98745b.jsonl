@@ -1,0 +1,15 @@
+{"role": "user", "content": "hello", "ts": 1789960758.7275763}
+{"role": "assistant", "content": "Hello! How can I assist you today?", "ts": 1789960766.140209}
+{"role": "user", "content": "[PDF: file]\n\n\n\n\n<!--USER_TEXT-->\n\nsummerize", "ts": 1789961092.052689}
+{"role": "assistant", "content": "It seems like you're referencing a file with a PDF, but you didn't actually send the file. Please share the PDF or describe its contents, and I'll summarize it for you.", "ts": 1789961100.4332654}
+{"role": "user", "content": "[PDF: file]\n\n\n\n\n<!--USER_TEXT-->\n\nsummerize", "ts": 1789961119.6060848}
+{"role": "assistant", "content": "I still don't have the file. Could you please share the PDF with me or type its contents directly so I can help you summarize it?", "ts": 1789961127.6780784}
+{"role": "user", "content": "search for python tutorials", "ts": 1789961154.1210215}
+{"role": "assistant", "content": "Searching for that now.", "ts": 1789961157.8880498}
+{"role": "user", "content": "email me hello", "ts": 1789961177.6167572}
+{"role": "assistant", "content": "Email sent.", "ts": 1789961185.3381696}
+{"role": "user", "content": "email me in 2 minutes about chatgpt", "ts": 1789961207.0062919}
+{"role": "assistant", "content": "Email scheduled.", "ts": 1789961216.062526}
+{"role": "user", "content": "open youtube.com", "ts": 1789961331.3863966}
+{"role": "assistant", "content": "**Scheduled email sent \u2014 06:29**\n\nSubject: Hello\n\nStatus: Email sent to kaikagecapital@gmail.com", "ts": 1789961340.9319117}
+{"role": "assistant", "content": "Opening that in your browser.", "ts": 1789961341.203447}
